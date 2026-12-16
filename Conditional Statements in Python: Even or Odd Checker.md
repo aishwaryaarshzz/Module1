@@ -12,11 +12,8 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
-a=int(input())
-if a%2==0:
-    print("EVEN")
-else:
-    print("ODD")
+<img width="172" height="143" alt="Screenshot 2026-12-16 101356" src="https://github.com/user-attachments/assets/bb7efff5-453b-4ca3-856c-39a2c5bc2375" />
+
 
 ## Output
 <img width="296" height="222" alt="Screenshot 2026-12-16 101043" src="https://github.com/user-attachments/assets/9aa3ef0f-82c5-4e30-a373-2c195660949e" />
